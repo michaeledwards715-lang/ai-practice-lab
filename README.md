@@ -16,7 +16,7 @@ Build the skills to design AI workflows and agents and bring them to clients, br
 | Level | Focus | Status |
 |---|---|---|
 | 0 | Foundations: vocabulary, use cases | ✅ Complete (Nov 25, 2026) |
-| 1 | GitHub and repositories | Not started |
+| 1 | GitHub and repositories | complete |
 | 2 | Prompting and evals | Not started |
 | 3 | Workflow automation | Not started |
 | 4 | Single agents (Hermes) | Not started |
