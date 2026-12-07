@@ -27,3 +27,20 @@ expected close date, registration ID (TBD if unknown)
 [Example]
 Step 1: Search Salesforce for the customer name. If a deal
 already exists, stop and tell the partner it's already registered.
+
+
+## Test inputs
+1. Normal: (run the prompt as written; all process details given)
+2. Messy: add this to the context: "Also sometimes partners
+   email the deal, sometimes they use the portal, and Jen in
+   sales ops handles the weird ones, and there's a 90-day
+   expiry I think?"
+3. Edge case: remove the step about checking Salesforce for an
+   existing deal. Does the SOP still warn about duplicates,
+   or does it invent a step we never gave it?
+
+## Rubric (1-5 each)
+- 10 steps or fewer, each under 25 words
+- A new partner manager could follow it without asking anyone
+- Nothing made up: unknowns (like the form link) say MISSING
+- Includes the confirmation email template with all 5 bullets
