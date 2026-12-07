@@ -27,3 +27,4 @@ Build the skills to design AI workflows and agents and bring them to clients, br
 ## Files
 - [use-cases.md](use-cases.md): a catalog of AI use cases sorted into chatbot, workflow, or agent
 - [learning-log.md](learning-log.md): what I learn each day
+- [.claude/skills/ai-morning-brief](.claude/skills/ai-morning-brief/SKILL.md): a skill that emails me a daily AI news brief at 8 AM Central
