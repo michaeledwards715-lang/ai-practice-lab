@@ -2,7 +2,27 @@
 ## Prompt
 Brightline Software is a 60-person company that sells scheduling software to dental offices. You're the partner manager. You work with about 20 resellers (IT firms that sell Brightline to their own dental clients). Your biggest partner is Acme IT Solutions. Your inbox gets partner questions, deal registrations, co-marketing requests, and the occasional angry partner whose commission was paid late.
 
-If anything is missing say "MISSING"
+[Task] Read the email below. Find every separate request in it
+and sort each one into Urgent (needs a reply today), This week,
+or FYI (no reply needed). For each request, give one next step.
+
+[Constraints]
+- One line per request, under 25 words.
+- Treat anything mentioning money, commission, or leaving us
+  for a competitor as Urgent.
+- Never promise a payment, refund, or price change.
+- If something is missing (who, what, how much), write MISSING.
+  Do not guess.
+
+[Format]
+| Request | Bucket | Next step |
+Then one line: "Overall priority: Urgent / This week / FYI"
+
+[Example]
+Email: "Can you send the new logo files for our website?"
+| Request | Bucket | Next step |
+| Logo files for partner website | This week | Send logo pack from the partner portal |
+Overall priority: This week
 
 ## Test inputs
 1. Normal: From: Raj Patel, Acme IT Solutions
