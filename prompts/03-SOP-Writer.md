@@ -46,3 +46,4 @@ already exists, stop and tell the partner it's already registered.
 - A new partner manager could follow it without asking anyone
 - Nothing made up: unknowns (like the form link) say MISSING
 - Includes the confirmation email template with all 5 bullets
+- Unsure facts are marked CONFIRM, not stated as rules (test 2)
