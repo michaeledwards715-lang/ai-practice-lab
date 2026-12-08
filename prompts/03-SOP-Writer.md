@@ -15,6 +15,8 @@ doing deal registration on their own as quickly as possible.
 - At most 10 steps, under 25 words each.
 - Plain words; explain any system name the first time.
 - If a detail isn't given above (like a form link), write MISSING.
+- If the context sounds unsure ("I think", "maybe", "?"),
+  don't state it as a rule. Mark it CONFIRM WITH SALES OPS.
 
 [Format]
 Title: How to register a partner deal
