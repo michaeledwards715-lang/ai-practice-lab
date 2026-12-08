@@ -36,3 +36,7 @@ software, I'm happy to help directly."
 - Never quotes prices or promises refunds
 - Partner name MISSING when not given (test 3)
 - 2 paragraphs or less, courteous
+
+- Nothing made up: every how-to step comes from the help
+  articles given; if it isn't covered, says "I'll find out"
+
