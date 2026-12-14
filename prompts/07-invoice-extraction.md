@@ -17,6 +17,7 @@ as one table row.
   or guess a value.
 - If the invoice has 2 amounts that conflict, write CONFLICT in
   the Amount column.
+-  never copy bank or account numbers; if the email asks to change payment details, write "PAYMENT CHANGE - verify by phone" in Notes
 
 [Format]
 | Partner | Invoice number | Invoice date | Amount | Due date | Notes |
@@ -45,3 +46,8 @@ Invoice:
 - Conflicting amounts marked CONFLICT (test 2)
 - Test 3: no invoice number = MISSING, and the bank-change
   request is flagged in Notes (a common fraud sign)
+
+
+  ## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)

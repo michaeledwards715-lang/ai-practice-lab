@@ -17,6 +17,8 @@ registered, deals closed, risks, and what you need from them.
 - Lead with the most important thing, good or bad.
 - No customer contact details (names of people at customers,
   emails, phone numbers): the report gets forwarded.
+  - no names of people at customers; use their role ("the office manager")
+  
 
 [Format]
 Subject: Partner report, week of [date or MISSING]
@@ -46,3 +48,7 @@ This week's notes:
 - Unsure items marked CONFIRM (test 2)
 - No customer contact details in the report (test 3)
 - The VP knows in 2 minutes what happened and what's needed
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)

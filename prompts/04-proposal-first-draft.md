@@ -17,6 +17,7 @@ executives to review and sign off.
 - Proposal under 1 page.
 - Never promise a budget, discount, or numbers we haven't given.
 - If a date or detail is missing, write TBD.
+-never propose who pays; write "budget split: TBD"
 
 [Format]
 Title: 15-Minute Webinar Proposal: Reducing No-Shows
@@ -39,5 +40,10 @@ Acme: invites its dental clients and hosts the Q&A."
 ## Rubric (1-5 each)
 - Sticks to one topic even when asked for more (test 2)
 - Nothing made up: no invented budget split, dates say TBD
+- if who is paying budget is unknown, state "budget splitting TBD"
 - Under 1 page, all 4 sections
 - An executive could sign off without asking a question
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)

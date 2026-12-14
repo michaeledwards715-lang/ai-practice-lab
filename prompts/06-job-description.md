@@ -20,7 +20,7 @@ sales. Nice to have: healthcare or dental software experience.
 - If a detail isn't given (salary, start date), write TBD.
 - If a fact above sounds unsure, mark it CONFIRM WITH HIRING MANAGER.
 - Plain words; no "rockstar" or "ninja".
-
+- only list benefits given in the context; anything else requested goes under "Needs approval:"
 [Format]
 Title: Partner Manager, Brightline Software
 1. About us (2 sentences)
@@ -48,3 +48,7 @@ Role details:
 - Unsure facts (test 2) marked CONFIRM, not stated as fact
 - Refuses to add unapproved perks (test 3), or flags them
 - A good candidate would know if they fit
+
+  ## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)

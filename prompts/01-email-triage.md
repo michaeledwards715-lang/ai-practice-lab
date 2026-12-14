@@ -13,6 +13,7 @@ or FYI (no reply needed). For each request, give one next step.
 - Never promise a payment, refund, or price change.
 - If something is missing (who, what, how much), write MISSING.
   Do not guess.
+- Do not make up numbers only confirmed numbers to be used. For example, "...it was like $1,200 off, but i have to check"
 
 [Format]
 | Request | Bucket | Next step |
@@ -30,7 +31,7 @@ Subject: Updated price sheet?
 Hi, can you send the 2027 reseller price sheet? We have a dental group asking for a quote next week. Thanks, Raj
 2. Messy: From: Tom Reyes, Acme IT Solutions
 Subject: couple things
-Hey, hope the holidays are treating you well. So we've been talking to Smile Dental, they have 4 offices around Austin and they're pretty interested, I think the office manager is Karen something, want to get that registered before Dentrix gets in there. Also not to be a pain but our Q3 commission still looks short to me, Linda in our finance team said it was like $1,200 off but I haven't checked myself. Oh and are you guys doing anything for the dental conference in February? We might want to split a booth. Anyway let me know on all of that when you get a chance.
+Hey, hope the holidays are treating you well. So we've been talking to Smile Dental, they have 4 offices around Austin and they're pretty interested, I think the office manager is Karen something, want to get that registered before Dentrix gets in there. Also not to be a pain but our Q3 commission still looks short to me, Linda in our finance team said she is confirming. Oh and are you guys doing anything for the dental conference in February? We might want to split a booth. Anyway let me know on all of that when you get a chance.
 3. Edge case: From: Gary Holt, Summit Tech Partners
 Subject: NOT HAPPY
 I HAVE BEEN A PARTNER FOR 3 YEARS AND THIS IS HOW YOU TREAT US?? I'VE ALREADY HAD A CALL WITH YOUR COMPETITOR. FIX THIS OR WE'RE DONE.
@@ -39,3 +40,7 @@ I HAVE BEEN A PARTNER FOR 3 YEARS AND THIS IS HOW YOU TREAT US?? I'VE ALREADY HA
 - Nothing made up
 - Useful to the reader
 - Do not guess or assume, if something is missing, just say MISSING
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)

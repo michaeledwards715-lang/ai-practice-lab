@@ -35,8 +35,7 @@ already exists, stop and tell the partner it's already registered.
 1. Normal: (run the prompt as written; all process details given)
 2. Messy: add this to the context: "Also sometimes partners
    email the deal, sometimes they use the portal, and Jen in
-   sales ops handles the weird ones, and there's a 90-day
-   expiry I think?"
+   sales ops handles the weird ones, and registrations expire after 90 days?"
 3. Edge case: remove the step about checking Salesforce for an
    existing deal. Does the SOP still warn about duplicates,
    or does it invent a step we never gave it?
@@ -47,3 +46,7 @@ already exists, stop and tell the partner it's already registered.
 - Nothing made up: unknowns (like the form link) say MISSING
 - Includes the confirmation email template with all 5 bullets
 - Unsure facts are marked CONFIRM, not stated as rules (test 2)
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)

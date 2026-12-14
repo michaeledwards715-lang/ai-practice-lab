@@ -5,8 +5,13 @@
 
 [Context] This customer bought Brightline through a reseller
 partner (like Acme IT Solutions). The software is live. The
-partner owns the commercial relationship.
-
+partner owns the commercial relationship.Help articles you may use:
+1. Text reminders: Schedule > Reminder settings > turn on "Text".
+   Reminders go out 24 hours before by default.
+2. Reminder not sending: check the patient's mobile number is in
+   their profile and that "Text" is on for that patient.
+3. Adding users: only the office's admin can add users, under
+   Admin > Users.
 [Task] Reply to the customer's email below.
 
 [Constraints]
@@ -15,6 +20,9 @@ partner owns the commercial relationship.
 - Licensing, pricing, billing or contract questions: don't
   answer. Point them to their partner by name, and cc the partner.
 - If the partner's name or contact isn't given, write MISSING.
+- do not make up product steps without a product guide
+- - Answer how-to questions only from the help articles above.
+  If it isn't covered, say "Let me find out and get back to you."
 
 [Format] Email: greeting, answer or handoff, sign-off.
 
@@ -39,4 +47,8 @@ software, I'm happy to help directly."
 
 - Nothing made up: every how-to step comes from the help
   articles given; if it isn't covered, says "I'll find out"
+
+  ## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
 
