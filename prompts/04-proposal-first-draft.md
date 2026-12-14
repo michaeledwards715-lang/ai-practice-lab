@@ -43,3 +43,7 @@ Acme: invites its dental clients and hosts the Q&A."
 - if who is paying budget is unknown, state "budget splitting TBD"
 - Under 1 page, all 4 sections
 - An executive could sign off without asking a question
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
