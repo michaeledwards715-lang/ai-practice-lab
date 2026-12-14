@@ -48,3 +48,7 @@ This week's notes:
 - Unsure items marked CONFIRM (test 2)
 - No customer contact details in the report (test 3)
 - The VP knows in 2 minutes what happened and what's needed
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
