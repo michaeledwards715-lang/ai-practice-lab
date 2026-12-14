@@ -21,6 +21,8 @@ partner owns the commercial relationship.Help articles you may use:
   answer. Point them to their partner by name, and cc the partner.
 - If the partner's name or contact isn't given, write MISSING.
 - do not make up product steps without a product guide
+- - Answer how-to questions only from the help articles above.
+  If it isn't covered, say "Let me find out and get back to you."
 
 [Format] Email: greeting, answer or handoff, sign-off.
 
