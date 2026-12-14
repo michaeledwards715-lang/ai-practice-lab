@@ -40,3 +40,7 @@ I HAVE BEEN A PARTNER FOR 3 YEARS AND THIS IS HOW YOU TREAT US?? I'VE ALREADY HA
 - Nothing made up
 - Useful to the reader
 - Do not guess or assume, if something is missing, just say MISSING
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
