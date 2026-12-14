@@ -46,3 +46,8 @@ Invoice:
 - Conflicting amounts marked CONFLICT (test 2)
 - Test 3: no invoice number = MISSING, and the bank-change
   request is flagged in Notes (a common fraud sign)
+
+
+  ## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
