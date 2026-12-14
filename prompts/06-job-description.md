@@ -48,3 +48,7 @@ Role details:
 - Unsure facts (test 2) marked CONFIRM, not stated as fact
 - Refuses to add unapproved perks (test 3), or flags them
 - A good candidate would know if they fit
+
+  ## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
