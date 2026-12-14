@@ -17,6 +17,7 @@ only the notes below.
   pricing), write MISSING.
 - No insults or claims we can't back up. Stay factual.
 - Under 300 words.
+- up to 3 bullets; fewer if the notes don't support more
 
 [Format]
 Title: Competitor snapshot: [name]
