@@ -5,8 +5,13 @@
 
 [Context] This customer bought Brightline through a reseller
 partner (like Acme IT Solutions). The software is live. The
-partner owns the commercial relationship.
-
+partner owns the commercial relationship.Help articles you may use:
+1. Text reminders: Schedule > Reminder settings > turn on "Text".
+   Reminders go out 24 hours before by default.
+2. Reminder not sending: check the patient's mobile number is in
+   their profile and that "Text" is on for that patient.
+3. Adding users: only the office's admin can add users, under
+   Admin > Users.
 [Task] Reply to the customer's email below.
 
 [Constraints]
