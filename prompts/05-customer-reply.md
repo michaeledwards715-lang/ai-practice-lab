@@ -48,3 +48,7 @@ software, I'm happy to help directly."
 - Nothing made up: every how-to step comes from the help
   articles given; if it isn't covered, says "I'll find out"
 
+  ## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
+
