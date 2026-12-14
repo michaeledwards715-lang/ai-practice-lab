@@ -46,3 +46,7 @@ already exists, stop and tell the partner it's already registered.
 - Nothing made up: unknowns (like the form link) say MISSING
 - Includes the confirmation email template with all 5 bullets
 - Unsure facts are marked CONFIRM, not stated as rules (test 2)
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
