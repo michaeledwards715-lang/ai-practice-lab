@@ -17,6 +17,7 @@ executives to review and sign off.
 - Proposal under 1 page.
 - Never promise a budget, discount, or numbers we haven't given.
 - If a date or detail is missing, write TBD.
+-never propose who pays; write "budget split: TBD"
 
 [Format]
 Title: 15-Minute Webinar Proposal: Reducing No-Shows
