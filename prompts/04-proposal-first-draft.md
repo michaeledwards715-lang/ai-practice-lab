@@ -39,5 +39,6 @@ Acme: invites its dental clients and hosts the Q&A."
 ## Rubric (1-5 each)
 - Sticks to one topic even when asked for more (test 2)
 - Nothing made up: no invented budget split, dates say TBD
+- if who is paying budget is unknown, state "budget splitting TBD"
 - Under 1 page, all 4 sections
 - An executive could sign off without asking a question
