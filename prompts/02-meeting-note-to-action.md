@@ -52,5 +52,5 @@ No other topics. No next steps agreed. You must include a follow up note to tell
 ## Rubric (1-5 each)
 - Followed the format (title, context bullets, actions table)
 - Nothing made up: MISSING and TBD used, no invented actions
-- Every action shows Acme or Brightline side
+- Every action shows Acme or Brightline side, if not known leave it at TBD
 - Edge case: includes a follow-up to reschedule with Raj and flags the second-vendor risk
