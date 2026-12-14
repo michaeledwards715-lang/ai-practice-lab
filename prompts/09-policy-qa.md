@@ -50,3 +50,7 @@ Reseller question:
   of Partnerships
 - Handles all parts of a multi-part question (test 2)
 - Under 100 words, clear to a reseller
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
