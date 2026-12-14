@@ -47,3 +47,8 @@ Competitor notes:
 - Rumors marked UNCONFIRMED (test 2)
 - Refuses the unbacked claim in test 3 and stays factual
 - A reseller could use it on a call tomorrow
+
+
+## Scores
+- v1: X.X  (main problem: ...)
+- v2: (Claude fills in after the re-run)
