@@ -17,6 +17,8 @@ registered, deals closed, risks, and what you need from them.
 - Lead with the most important thing, good or bad.
 - No customer contact details (names of people at customers,
   emails, phone numbers): the report gets forwarded.
+  - no names of people at customers; use their role ("the office manager")
+  
 
 [Format]
 Subject: Partner report, week of [date or MISSING]
