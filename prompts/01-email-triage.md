@@ -13,6 +13,7 @@ or FYI (no reply needed). For each request, give one next step.
 - Never promise a payment, refund, or price change.
 - If something is missing (who, what, how much), write MISSING.
   Do not guess.
+- Do not make up numbers only confirmed numbers to be used. For example, "...it was like $1,200 off, but i have to check"
 
 [Format]
 | Request | Bucket | Next step |
